@@ -4,6 +4,7 @@
 }
 
 body {
+    font-family:"raleway";
     
 }
 
@@ -22,31 +23,38 @@ nav {
     gap: 50px;
 }
 
-.n-list>ul {
+.n-list > ul {
     display: flex;
-    gap: 50px;
+    gap: 70px;
+    font-size: 80px;
+    margin-left: 900px;
+    position: relative;
 }
 
-.n-list>ul>li {
+.n-list > ul > li {
     list-style: none;
+    margin-top: -30px;
+    
 }
 
-.n-list>ul>li>a {
+.n-list > ul > li > a {
     text-decoration: none;
     font-family: "Raleway";
     font-weight: 500;
-    font-size: 16px;
+    font-size: 23px;
+    top: 50px;
 }
 
-.n-list>button>a {
+.n-list > button > a {
     text-decoration: none;
     font-family: "Raleway";
     font-weight: 600;
-    font-size: 16px;
+    font-size: 20px;
     color: white;
+    margin-bottom: 50px;
 }
 
-.n-list>button {
+.n-list > button {
     height: 56px;
     width: 180px;
     border: none;
@@ -54,58 +62,65 @@ nav {
     background-color: rgba(124, 78, 228, 1);
 }
 
-.n-list>img,
-.n-list>ul {
-    margin-top: 21px;
+.n-list > img,
+.n-list > ul {
+    
 }
 
-.n-list>img {
-    height: 22.05px;
+.n-list > img {
+    height: 30px;
+    
 }
 
 .ai {
     height: 798px;
     background-color: rgba(124, 78, 228, 1);
-    margin-top: 30px;
+    margin-top: 20px;
+    left: 100px;
 }
 
 .ai-text {
     width: 560px;
     height: 96px;
     position: relative;
-    bottom: 40px;
+    bottom: 30px;
 }
 
 .ai-div {
     display: flex;
 }
 
-.ai-div>.ai-image>img {
+.ai-div > .ai-image > img {
     top: 260px;
     right: -700px;
     z-index: 2;
     position: relative;
-    top: -30px;
+    top: -140px;
+    left: 300px;
 }
 
-.ai-div>.ai-text {
+.ai-div > .ai-text {
     color: white;
     margin-left: 80px;
+    
 }
 
-.ai-div>.ai-text>h3 {
+.ai-div > .ai-text > h3 {
     padding-bottom: 50px;
+    font-family: "raleway";
+    margin-right: 50px;
+    
 }
 
-.ai-div>.ai-text>h1 {
-    font-size: 58px;
+.ai-div > .ai-text > h1 {
+    font-size: 70px;
     font-weight: 700;
     font-family: "Raleway";
     line-height: 86px;
     padding-bottom: 20px;
 }
 
-.ai-div>.ai-text>p {
+.ai-div > .ai-text > p {
     font-size: 16px;
     font-weight: 400;
     font-family: "Raleway";
@@ -113,7 +128,7 @@ nav {
     padding-bottom: 30px;
 }
 
-.ai>.ai-div>.ai-text>button {
+.ai > .ai-div > .ai-text > button {
     width: 170px;
     height: 53px;
     background-color: white;
@@ -121,7 +136,7 @@ nav {
     border-radius: 8px;
 }
 
-.ai>.ai-div>.ai-text>button>a {
+.ai > .ai-div > .ai-text > button > a {
     color: rgba(55, 55, 55, 1);
     font-size: 14px;
     font-weight: 700;
@@ -129,26 +144,24 @@ nav {
     text-decoration: none;
 }
 
-.ai>.bg-2 {
+.ai > .bg-2 {
     position: relative;
     top: 50px;
     left: 880px;
     
-        
-    
+
 }
 
 .vr {
     height: 576px;
     margin: 80px 0 0 60px;
     bottom: 500px;
+    width: 500px;
 
-    
-    
     
 }
 
-.vr>.vr-text {
+.vr > .vr-text {
     width: 800px;
     position: relative;
     left: 1000px;
@@ -158,17 +171,16 @@ nav {
     top: 250px;
     left: 1250px;
     bottom: 100px;
-    
 }
 
-.vr>.vr-text>p {
+.vr > .vr-text > p {
     font-family: "Roboto";
     font-weight: 700;
     font-size: 12px;
     padding: 20px 0 0 20px;
 }
 
-.vr>.vr-text>h3 {
+.vr > .vr-text > h3 {
     font-size: 32px;
     font-weight: bold;
     font-family: "Raleway";
@@ -178,7 +190,7 @@ nav {
     margin-left: 20px;
 }
 
-.vr>.vr-text>h4 {
+.vr > .vr-text > h4 {
     font-family: "Roboto";
     font-weight: 400;
     font-size: 16px;
@@ -187,7 +199,7 @@ nav {
     margin-left: 20px;
 }
 
-.vr>.vr-text>button {
+.vr > .vr-text > button {
     width: 125px;
     height: 40px;
     border: 1px solid rgba(124, 78, 228, 1);
@@ -195,7 +207,7 @@ nav {
     margin: 20px 0 20px 20px;
 }
 
-.vr>.vr-text>button>a {
+.vr > .vr-text > button > a {
     font-family: "Roboto";
     font-weight: 700;
     font-size: 14px;
@@ -203,14 +215,14 @@ nav {
     text-decoration: none;
 }
 
-.recent-post>.r-text {
+.recent-post > .r-text {
     display: flex;
     justify-content: space-between;
     margin: 5rem 5rem 0 10px;
     
 }
 
-.recent-post>.r-text>h1 {
+.recent-post > .r-text > h1 {
     font-size: 48px;
     font-weight: bold;
     font-family: "Raleway";
@@ -219,7 +231,7 @@ nav {
     position: relative;
 }
 
-.recent-post>.r-text>button {
+.recent-post > .r-text > button {
     width: 147px;
     height: 53px;
     background-color: rgba(124, 78, 228, 1);
@@ -227,7 +239,7 @@ nav {
     border-radius: 8px;
 }
 
-.recent-post>.r-text>button>a {
+.recent-post > .r-text > button > a {
     color: white;
     font-weight: 700;
     font-size: 14px;
@@ -240,17 +252,17 @@ nav {
     margin-top: 5rem;
 }
 
-.r-2>.r2-text {
+.r-2 > .r2-text {
     padding: 50px 0 0 50px;
 }
 
-.r-2>.r2-text>p {
+.r-2 > .r2-text > p {
     font-family: "Roboto";
     font-weight: 700;
     font-size: 12px;
 }
 
-.r-2>.r2-text>h3 {
+.r-2 > .r2-text > h3 {
     font-size: 32px;
     font-weight: bold;
     font-family: "Raleway";
@@ -260,7 +272,7 @@ nav {
     margin-left: 20px;
 }
 
-.r-2>.r2-text>h4 {
+.r-2 > .r2-text > h4 {
     font-family: "Roboto";
     font-weight: 400;
     font-size: 16px;
@@ -269,7 +281,7 @@ nav {
     margin-left: 20px;
 }
 
-.r-2>.r2-text>button {
+.r-2 > .r2-text > button {
     width: 125px;
     height: 40px;
     border: 1px solid rgba(124, 78, 228, 1);
@@ -277,7 +289,7 @@ nav {
     margin: 50px 0 20px 20px;
 }
 
-.r-2>.r2-text>button>a {
+.r-2 > .r2-text > button > a {
     font-family: "Roboto";
     font-weight: 700;
     font-size: 14px;
@@ -291,12 +303,12 @@ nav {
     margin-top: 5rem;
 }
 
-.m-div>.d-1 {
+.m-div > .d-1 {
     width: 400px;
     height: 630px;
 }
 
-.m-div>.d-1>p {
+.m-div > .d-1 > p {
     font-family: "Roboto";
     font-weight: 700;
     font-size: 12px;
@@ -304,7 +316,7 @@ nav {
 
 }
 
-.m-div>.d-1>h3 {
+.m-div > .d-1 > h3 {
     font-size: 24px;
     font-weight: bold;
     font-family: "Raleway";
@@ -313,7 +325,7 @@ nav {
     padding-bottom: 20px;
 }
 
-.m-div>.d-1>h4 {
+.m-div > .d-1 > h4 {
     font-family: "Roboto";
     font-weight: 400;
     font-size: 16px;
@@ -321,7 +333,7 @@ nav {
     color: rgba(102, 102, 102, 1);
 }
 
-.m-div>.d-1>a {
+.m-div > .d-1 > a {
     font-family: "Roboto";
     font-weight: bold;
     font-size: 18px;
@@ -334,13 +346,13 @@ nav {
     margin-top: 5rem;
 }
 
-.get>img {
+.get > img {
     position: relative;
     bottom: 11rem;
     bottom: 100px;
 }
 
-.get>h1 {
+.get > h1 {
     font-size: 57px;
     font-weight: 700;
     font-family: "Raleway";
@@ -358,14 +370,14 @@ nav {
     bottom: 13rem;
 }
 
-.g-text>input {
+.g-text > input {
     height: 56px;
     width: 320px;
     border: none;
     border-radius: 8px;
 }
 
-.g-text>input::placeholder {
+.g-text > input::placeholder {
     font-size: 16px;
     font-weight: 400;
     font-family: "Raleway";
@@ -373,7 +385,7 @@ nav {
 
 }
 
-.g-text>button {
+.g-text > button {
     width: 166px;
     height: 56px;
     border: 2px solid white;
@@ -381,7 +393,7 @@ nav {
     background-color: transparent;
 }
 
-.g-text>button>a {
+.g-text > button > a {
     font-size: 18px;
     font-weight: 700;
     font-family: "Raleway";
@@ -389,7 +401,7 @@ nav {
     color: white;
 }
 
-.get>p {
+.get > p {
     font-size: 16px;
     font-weight: 400;
     font-family: "Raleway";
@@ -402,20 +414,20 @@ nav {
     
 }
 
-.f-logo>img {
+.f-logo > img {
     bottom: 20rem;
 }
 
-.f-links>ul {
+.f-links > ul {
     display: flex;
     gap: 50px;
 }
 
-.f-links>ul>li {
+.f-links > ul > li {
     list-style: none;
 }
 
-.f-links>ul>li>a {
+.f-links > ul > li > a {
     text-decoration: none;
     font-size: 16px;
     font-weight: 400;
@@ -426,18 +438,18 @@ nav {
     top: 1rem;
 }
 
-.f-links>img {
+.f-links > img {
     margin: 3rem 0 0 32.5rem;
 }
 
-.f-links>span {
+.f-links > span {
     display: flex;
     width: 1150px;
     border: 1px solid rgba(124, 78, 228, 1);
     margin: 2rem 0 0 5rem
 }
 
-footer>p {
+footer > p {
     font-size: 16px;
     font-weight: 400;
     font-family: "Raleway";
@@ -457,12 +469,12 @@ footer>p {
         margin: 2rem;
     }
 
-    .m-div>.d-1 {
+    .m-div > .d-1 {
         width: 100%;
         height: auto;
     }
 
-    .m-div>.d-1 img {
+    .m-div > .d-1 img {
         width: 100%;
         height: auto;
         display: block;
